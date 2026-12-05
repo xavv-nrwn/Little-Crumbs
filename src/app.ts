@@ -22,3 +22,5 @@ let PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log(`Server TypeScript berjalan di port ${PORT}`);
 });
+
+export default app;
